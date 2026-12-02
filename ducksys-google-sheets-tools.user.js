@@ -6,8 +6,8 @@
 // @match        https://docs.google.com/spreadsheets/d/*
 // @match        https://docs.google.com/spreadsheets/u/*/d/*
 // @author       Ducksy (AS)
-// @updateURL    *
-// @downloadURL  *
+// @updateURL    https://github.com/Ducksy-B/ducksys-sheets-tools/raw/refs/heads/main/ducksys-google-sheets-tools.user.js
+// @downloadURL  https://github.com/Ducksy-B/ducksys-sheets-tools/raw/refs/heads/main/ducksys-google-sheets-tools.user.js
 // @grant        none
 // ==/UserScript==
 
